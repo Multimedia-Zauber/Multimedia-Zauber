@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" role="img" aria-labelledby="title">
+<title id="title">Technologien und Lernbereiche</title>
+<rect x=".5" y=".5" width="959" height="141" rx="14" fill="#10192b" stroke="#344767"/>
+<g font-family="system-ui, Segoe UI, sans-serif" font-size="21" font-weight="650">
+  <g transform="translate(17 16)"><rect width="174" height="48" rx="8" fill="#26334e"/><text x="87" y="30" text-anchor="middle" fill="#ffb0a2">HTML</text></g>
+  <g transform="translate(205 16)"><rect width="174" height="48" rx="8" fill="#26334e"/><text x="87" y="30" text-anchor="middle" fill="#99c9ff">CSS</text></g>
+  <g transform="translate(393 16)"><rect width="174" height="48" rx="8" fill="#26334e"/><text x="87" y="30" text-anchor="middle" fill="#ffe38a">JavaScript</text></g>
+  <g transform="translate(581 16)"><rect width="174" height="48" rx="8" fill="#26334e"/><text x="87" y="30" text-anchor="middle" fill="#9cdaff">Python</text></g>
+  <g transform="translate(769 16)"><rect width="174" height="48" rx="8" fill="#26334e"/><text x="87" y="30" text-anchor="middle" fill="#83dfd1">Arduino</text></g>
+  <g transform="translate(17 78)"><rect width="174" height="48" rx="8" fill="#1d2b43"/><text x="87" y="30" text-anchor="middle" fill="#ffb29d">Git</text></g>
+  <g transform="translate(205 78)"><rect width="174" height="48" rx="8" fill="#1d2b43"/><text x="87" y="30" text-anchor="middle" fill="#b9bcff">Networks</text></g>
+  <g transform="translate(393 78)"><rect width="174" height="48" rx="8" fill="#1d2b43"/><text x="87" y="30" text-anchor="middle" fill="#96e5ce">IT Security</text></g>
+  <g transform="translate(581 78)"><rect width="174" height="48" rx="8" fill="#1d2b43"/><text x="87" y="30" text-anchor="middle" fill="#cfb2ff">Astronomy</text></g>
+  <g transform="translate(769 78)"><rect width="174" height="48" rx="8" fill="#1d2b43"/><text x="87" y="30" text-anchor="middle" fill="#a4d7ff">Multimedia</text></g>
+</g>
+</svg>
